@@ -17,7 +17,7 @@ fi;
 
 read -rp "do you want to install system-wise (requires sudo) [y/N] " ANS
 if [[ "$ANS" =~ ^[Yy]$ ]]; then
-    if sudo -v && sudo cp ./meow /usr/local/bin/mewo && sudo chmod 755 /usr/local/bin/mewo; then
+    if sudo -v && sudo cp ./mewo /usr/local/bin/mewo && sudo chmod 755 /usr/local/bin/mewo; then
         echo "installed successfully"
     else
         echo "couldn't install!"
