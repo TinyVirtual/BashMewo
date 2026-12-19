@@ -75,7 +75,7 @@ int main(int argc,char **argv){
             return 0;
         }
     }
-    printf("meow~ ");
+    printf("mewo~ ");
     int meowtable[argc];
     int meowcount = 0;
     for(int i = 0; i < argc; i++) meowtable[i] = 0;
