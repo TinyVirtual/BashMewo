@@ -2,22 +2,22 @@
 
 echo "compiling meow";
 
-if [[ -f "./meow.c" ]]; then
+if [[ -f "./mewo.c" ]]; then
     gcc -o ./meow ./meow.c
 else
-    git clone https://github.com/TinyVirtual/BashMeow && cd BashMeow && gcc -o ./meow ./meow.c
+    git clone https://github.com/TinyVirtual/BashMewo && cd BashMewo && gcc -o ./mewo ./mewo.c
 fi;
 
-if [[ -f "./meow" ]]; then
+if [[ -f "./mewo" ]]; then
     echo "compiled successfully"
 else
-    echo "fail, please open an issue at https://github.com/TinyVirtual/BashMeow/issues"
+    echo "fail, please open an issue at https://github.com/TinyVirtual/BashMewo/issues"
     exit 1
 fi;
 
 read -rp "do you want to install system-wise (requires sudo) [y/N] " ANS
 if [[ "$ANS" =~ ^[Yy]$ ]]; then
-    if sudo -v && sudo cp ./meow /usr/local/bin/meow && sudo chmod 755 /usr/local/bin/meow; then
+    if sudo -v && sudo cp ./meow /usr/local/bin/mewo && sudo chmod 755 /usr/local/bin/mewo; then
         echo "installed successfully"
     else
         echo "couldn't install!"
